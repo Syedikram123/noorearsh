@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Islamic Quiz | Noor e Arsh</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Amiri&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="language-toggle">
+  <i class="fa-solid fa-language"></i>
+  <select id="langSelect">
+    <option value="en">English</option>
+    <option value="ur">Urdu</option>
+  </select>
+</div>
+
+
+
+  <main class="quiz-container">
+
+    <header class="quiz-header">
+      <h1>Islamic Quiz 🕌 </h1>
+      <p class="subtitle">Learn something beautiful this Ramadan</p>
+    </header>
+
+    <section class="quiz-card">
+
+      <div id="question" class="question">
+        Loading question...
+      </div>
+
+      <div id="options" class="options">
+        <!-- Options injected by JS -->
+      </div>
+
+      <div class="result">
+        <p id="feedback"></p>
+        <p id="reference" class="reference"></p>
+      </div>
+
+      <button id="nextBtn" class="next-btn" onclick="loadQuestion()">
+        Next Question →
+      </button>
+
+    </section>
+
+    <footer class="quiz-footer" onclick="openWhatsApp()">
+  <div class="footer-powered">
+    Powered by <span class="footer-brand">Noor e Arsh</span>
+  </div>
+
+  <div class="footer-contact">
+    <i class="fa-brands fa-whatsapp footer-whatsapp-icon"></i>
+    <span class="footer-separator">|</span>
+    <span class="footer-number">+91 8951337609</span>
+  </div>
+</footer>
+
+
+
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+  function openWhatsApp() {
+    window.open(
+      "https://wa.me/918951337609?text=Ramadan%20Cards%20Available%3F",
+      "_blank"
+    );
+  }
+</script>
+
+</body>
+</html>

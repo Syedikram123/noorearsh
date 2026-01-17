@@ -1,0 +1,188 @@
+[
+  {
+    "question": "What does Zam Zam mean in Arabic?",
+    "options": ["Holy water", "Water well", "Stop", "Drink"],
+    "answer": "Stop",
+    "reference": "Ibn ‘Abbaas said: The Prophet (ﷺ) added, “May Allah bestow Mercy on Ismaa’eel’s mother! Had she left the Zamzam alone (flowing without trying to control it) (or had she not scooped from that water) (to fill her water-skin), Zamzam would have been a stream flowing on the surface of the earth.”"
+  },
+  {
+    "question": "What was the relation between Prophet Musa (alayhi as-salaam) & Prophet Haroon (alayhi as-salaam)?",
+    "options": ["Cousins", "Brothers", "Friends", "Nephew"],
+    "answer": "Brothers",
+    "reference": "“And Allah sent Haroon, the brother of Musa as a support to Musa when He wanted to send him to Pharaoh, to call him to worship Allah. This was in response to the request of Musa:And We granted him his brother Haroon (Aaron), (also) a Prophet, out of Our Mercy[Quran 19:53]"
+  },
+  {
+    "question": "Which Prophet (as) had control of the Jinn and was able to talk to animals?",
+    "options": ["Sulaiman (as)", "Dawud (as)", "Yunus (as)", "Musa (as)"],
+    "answer": "Sulaiman (as)",
+    "reference": "Prophet Sulaiman (as) was known for his wisdom and knowledge, and was bestowed with many special gifts and powers, such as the ability to command wind and the mystical jinn, and could understand and speak the language of animals, birds and insects."
+  },
+  {
+    "question": "What is Az-Zaqqum?",
+    "options": ["Food for the people of hellfire", "Drink for the people of hellfire", "Home for the people of hellfire", "Clothes for the people of hellfire"],
+    "answer": "Food for the people of hellfire",
+    "reference": "“Then indeed you, O those astray [who are] deniers, Will be eating from trees of zaqqum” (Quran 56:51-52)" 
+	},
+  {
+    "question": "Who was a first cousin of Prophet Muhammad (peace be upon him)?",
+    "options": ["Abdullah ibn al-Abbas (ra)", "Abdullah ibn Umar (ra)", "Khalid ibn Waleed (ra)", "Abu Hurairah (ra)"],
+    "answer": "Abdullah ibn al-Abbas (ra)",
+    "reference": "Abdullah was the son of Abbas, an uncle of the Prophet ﷺ. He was born just three years before the Hijrah."
+	},
+  {
+    "question": "In Jannah, what is Tuba?",
+    "options": ["A fruit", "A tree", "A river", "A door"],
+    "answer": "A tree",
+    "reference": "“Those who believe, and work righteousness, Tuba is for them and a beautiful place of (final) return.” (Quran 13:29)" 
+	},
+  {
+    "question": "Which Surah is referred as the often-repeating verses Surah?",
+    "options": ["Surah Ikhlas", "Surah Fatihah", "Surah Naas", "Surah Rahman"],
+    "answer": "Surah Fatihah",
+    "reference": "Abu Sa‘eed al-Mu‘alla (r) that the Messenger of Allah (ﷺ) said to him: “I will surely teach you a soorah that is the greatest soorah in the Qur’an…” Then he said: “Al-hamdu Lillahi Rabb al-‘Aalameen… It is the seven oft-repeated verses and the Glorious Qur’an that I have been given (cf. al-Hijr 15:87).” (Bukhari 4474)"
+	},
+  {
+    "question": "Which Angel will blow the horn to signal the Day of Judgement?",
+    "options": ["Israfeel (as)", "Jibraeel (as)", "Mikaeel (as)", "Malik UL Moat (as)"],
+    "answer": "Israfeel (as)",
+    "reference": "Messenger of Allah (ﷺ) said, “How can I feel at ease when the Angel of the Trumpet, (Israfil) has put his lips to the Trumpet and is waiting for the order to blow it”. (Tirmidhi, Hasan)"
+	},
+  {
+    "question": " Which uncle of Prophet Muhammad (peace be upon him) didn’t accept Islam?",
+    "options": ["Abdul Muttalib", "Hamza", "Abu Lahab", "Al-Abbas"],
+    "answer": "Abu Lahab",
+    "reference": "“Perished be the hands of Abu Lahab and ruined he be, Neither his wealth nor what he has earned shall avail him. He shall shortly roast in a flaming fire. And his wife — laden with faggots, Shall have a rope of palm fiber round her neck.” (Qur’an 111:1-5)"
+	},
+  {
+    "question": "Which Surah doesn’t begin with the bismillah?",
+    "options": ["Surah Rahman", "Surah Yasin", "Surah Fatihah", "Surah Tawbah"],
+    "answer": "Surah Tawbah",
+    "reference": "QURAN [Para-10]"
+	},
+  {
+    "question": "What is Abu Bakr (r)’s full name?",
+    "options": ["Abdur Rahman ibn Uthman", "Uthman ibn Abdullah", "Abdullah ibn Uthman", "Abdullah ibn Abdur Rahman"],
+    "answer": "Abdullah ibn Uthman",
+    "reference": "His full name is Abdullah bin Abu Quhafah Uthman bin Aamer Al Qurashi Al Taymi. His lineage joins with that of the Prophet ﷺ six generations before himself, in Murrah Ben Kaab."
+	},
+  {
+    "question": "How many gates of Jannah are there?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "8",
+    "reference": "The Messenger of Allah (ﷺ) said: ‘Whoever performs Wudu’ and does it well, then says: “Ashhadu an la ilaha ill-Allah was ashhadu anna Muhammadan ‘abduhu wa rasuluh (I bear witness that there is none worthy of worship except Allah, and I bear witness that Muhammad is his slave and Messenger),” eight gates of Paradise will be opened for him, and he may enter through whichever one he wishes.'”"
+    },
+  {
+    "question": "Which fruit is mentioned in the Quran?",
+    "options": ["Grapes", "Apple", "Mango", "Orange"],
+    "answer": "Grapes",
+    "reference": "“By means of it We produce gardens of dates and grapes for you, in which there are many fruits for you and from which you eat. (23:19)”"
+	},
+  {
+    "question": " Where is it not allowed to pray Salah?",
+    "options": ["Inside the Kaaba", "Graveyard", "Market", "Stairs"],
+    "answer": "Graveyard",
+    "reference": "Ibn ‘Umar relates that the Prophet ﷺ in seven places: “dunghills, slaughterhouses, graveyards, middle of the road, bathhouses, watering places where the camels drink and rest, and onthe roof of the house of Allah [the Ka’bah in Makkah].” [Ibn Majah, ‘Abd ibn Humaid, and Tirmidhi] "
+	},
+  {
+    "question": "In which battle did some Muslim archers disobey the order of Prophet Muhammad ﷺ?",
+    "options": ["Battle of Badr", "Battle of Khaybar", "Battle of Uhud", "Battle of Khandaq"],
+    "answer": "Battle of Uhud",
+    "reference": "They disobeyed the orders of the Prophet ﷺ as they thought that the battle was over."
+	},
+  {
+    "question": "How many Prophets did Prophet Muhammad ﷺ meet in the night of Miraaj?",
+    "options": ["6", "8", "5", "7"],
+    "answer": "8",
+    "reference": "Muhammad ﷺ met the Prophets Adam, Yahya (John), Isa (Jesus), Yusuf (Joseph), Idris, Harun (Aaron), Musa (Moses), and Ibrahim (Abraham) and visit hell and paradise."
+	},
+  {
+    "question": "Who is one of the 4 best women of Jannah?",
+    "options": ["Aasiya (wife of Firawn)", "Hajar (wife of Ibrahim (as))", "Aisha (wife of Muhammad ﷺ)", "Ruqayyah (wife of Uthman)"],
+    "answer": "Aasiya (wife of Firawn)",
+    "reference": "Prophet Muhammad ﷺ said: “The best of women among the people of Paradise are Khadija bint Khuwaylid, Fatimah bint Muhammad, Maryam bint ‘Imran, and ‘Asiyah bint Muzahim, the wife of Pharaoh.” (Musnad Aḥmad 2896)"
+	},
+  {
+    "question": "Which Prophet (as) is mentioned the most in the Quran by name?",
+    "options": ["Prophet Muhammad ﷺ", "Prophet Isa (as)", "Prophet Musa (as)", "Prophet Adam (as)"],
+    "answer": "Prophet Musa (as)",
+    "reference": "He was mentioned 136 times. He was mentioned the most in the Quran, as his story and the morals within them transcends time and has great value in Islamic history. "
+	},
+  {
+    "question": " Which pillar was commanded in the journey of al Isra wal Miraaj?",
+    "options": ["Fasting Ramadan", "Performing Hajj", "Praying 5 Times Salah", "Paying Zakat"],
+    "answer": "Praying 5 Times Salah",
+    "reference": "Al-Bukhaari (349) and Muslim (162) narrated from Anas ibn Maalik (r) the famous hadeeth of the Isra’ (Prophet’s Night Journey) in which it is reported that the Messenger of Allah ﷺ said:“Then Allah revealed what He revealed to me, and enjoined fifty prayers on me every day and night. I came back down to Moosa (as) and he said: What did your Lord enjoin upon your ummah? I said: Fifty prayers. He said: Go back to your Lord and ask Him to reduce it… I kept going back and forth between my Lord, may He be blessed and exalted, and Moosa (peace be upon him), until He said: ‘O Muhammad, they are five prayers each day and night, for every prayer there will be a tenfold (reward), and that is fifty prayers.”"
+	},
+  {
+    "question": "Which Angel is Hellfire’s gatekeeper?",
+    "options": ["Jibraeel (as)", "Mikaeel (as)", "Maalik (as)", "Israfeel (as)"],
+    "answer": "Maalik (as)",
+    "reference": "“Surely, the disbelievers will be in the torment of Hell to abide therein forever. (The torment) will not be lightened for them, and they will be plunged into destruction with deep regrets, sorrows and in despair therein. We wronged them not, but they were the wrongdoers.And they will cry: ‘O Malik! Let your Lord make an end of us’ He will say: ‘Surely, you shall abide forever.’  Indeed We have brought the truth to you, but most of you have a hatred for the truth” (Quran 43:74-78)"
+	},
+  {
+    "question": "How many times was Prophet Muhammad (peace be upon him)’s heart physically washed by Angel Jibraeel?",
+    "options": ["0", "1", "2", "3"],
+    "answer": "2",
+    "reference": "The first occurred when he was small and living among Banu Sa’d. The second occurred on the night of the Isra wal Miraaj."
+	},
+  {
+    "question": "What should you do if you forget to say Bismillah before eating?",
+    "options": ["Say Astaghfirullah", "Say Bismillah", "Say Bismillah Awwalahu wa Aakhiruhu", "It’s ok, keep eating"],
+    "answer": "Say Bismillah Awwalahu wa Aakhiruhu",
+    "reference": "Prophet Muhammad ﷺ said: “When one of you eats, let him mention the name of Allah. If he forgets to mention the name of Allah at the beginning, let him say: In the name of Allah at the beginning and at the end (Bismillahi awwalahu wa aakhirahu).” (Abu Dawud 3767, Tirmidhi 1858 & Ibn Majah 3264)"
+	},
+  {
+    "question": "What was the first masjid Prophet Muhammad (peace be upon him) built?",
+    "options": ["Masjid Quba", "Masjid an Nabawi", "Masjid al Haram", "Masjid al Aqsa"],
+    "answer": "Masjid Quba",
+    "reference": "Ibn al-Qayyim (r) said in Zaad al-Ma’aad (3/58), when describing the arrival of the Messenger ﷺ in Madeenah:The Muslims said takbeer, rejoicing at his arrival, and they went out to meet him… He continued until he stopped in Quba’, among Banu ‘Amr ibn ‘Awf, and he stayed among them for fourteen days, and founded the mosque of Quba’, which is the first mosque to be established after the beginning of his Prophethood."
+	},
+  {
+    "question": "Who narrated the most number of ahadeeth?",
+    "options": ["Abu Hurayrah (r)", "Abdullah ibn Umar (r)", "Anas ibn Maalik (r)", "Aisha bint Abu Bakr (r)"],
+    "answer": "Abu Hurayrah (r)",
+    "reference": "Abu Hurayrah (Abdur-Rahman) d.59 AH at the age of 78; he narrated 5,374 Ahadith. "
+	},
+  {
+    "question": "How many Prophets (as) are mentioned by name in the Quran?",
+    "options": ["25", "313", "110,000", "124,000"],
+    "answer": "25",
+    "reference": "QURAN [Para 1-30]"
+	},
+  {
+    "question": "In sujood, which body part shouldn’t be touching the ground?",
+    "options": ["Forearms", "Nose", "Feet", "Hands"],
+    "answer": "Forearms",
+    "reference": "Prophet Muhammad ﷺ said: “Be straight in prostration and let none of you put his forearms on the ground like a dog.” (Sahih al-Bukhari 788, Sahih Muslim 493)"
+	},
+  {
+    "question": "How many times more reward does one gets for praying salah inside Masjid al Aqsa?",
+    "options": ["250 times more", "500 times more", "1,000 times more", "50,000 times more"],
+    "answer": "500 times more",
+    "reference": "Prophet Muhammad ﷺ said: “A prayer in Makkah (Ka’bah) is worth 100,000 times (reward), a prayer in my Masjid (Madinah) is worth 1,000 times and a prayer in Al-Aqsa Sanctuary is worth 500 times more reward than anywhere else.” [Tabarani, Bayhaqi, Suyuti]"
+	},
+  {
+    "question": "When does Allah say we should say Innā lillāhi wa innā ilayhi rāji‘ūn?",
+    "options": ["Only at someone’s death", "When any calamity happens", "Wishing someone dies", "When you read it in the Quran"],
+    "answer": "When any calamity happens",
+    "reference": "Allah says: “We will certainly test you with a touch of fear and famine and loss of property, life, and crops when faced with a disaster, say, “Surely to Allah we belong and to Him we will ˹all˺ return.” (Quran 2:155-156)"
+	},
+  {
+    "question": "Which is the benefit of maintaining family ties?",
+    "options": ["Increase in life", "Status of a martyr", "Status of a Quran hafidh", "Status of a haaji"],
+    "answer": "Increase in life",
+    "reference": "The Prophet ﷺ said: “Whoever would like his rizq (provision) to be increased and his life to be extended, should uphold the ties of kinship.” (Bukhari 5986 and Muslim 2557)"
+	},
+  {
+    "question": "When is our Dua more readily accepted?",
+    "options": ["During Sunrise", "During Rain", "Day time", "If going through ease"],
+    "answer": "During Rain",
+    "reference": "Prophet Muhammad ﷺ said: “Two (du‘as) are not rejected: du‘a at the time of the call to prayer and du‘a at the time of rain.” (al-Hakim in al-Mustadrak (2534); at-Tabarani in al-Mu‘jam al-Kabir (5756); classed as sahih by al-Albani in Sahih al-Jami‘ (3078).)"
+	},
+  {
+    "question": "What does Allah’s name Al-Mu’izz mean?",
+    "options": ["The One who dishonours", "The One who will judge", "The One who honours", "The One who sees it all"],
+    "answer": "The One who honours",
+    "reference": "Say (O Muhammad ﷺ): “O Allah! Possessor of the kingdom, You give the kingdom to whom You will, and You take the kingdom from whom You will, and You endue with honour whom You will, and You humiliate whom You will. In Your Hand is the good. Verily, You are Able to do all things.” (Quran 3:26)"
+  }
+]
