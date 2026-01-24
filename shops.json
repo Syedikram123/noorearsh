@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "shop_name": "Rahman Paper Mart",
+    "description": "Best stationery & gift items in your area. Serving with honesty.",
+    "phone": "9391838585",
+    "whatsapp": "919391838585",
+    "instagram": "https://instagram.com/rahman_paper",
+    "location": "https://maps.app.goo.gl/xxxx"
+  },
+  {
+    "id": "2",
+    "shop_name": "Noor Fancy Store",
+    "description": "Ramadan cards, perfumes, gifts & decoration items.",
+    "phone": "9876543210",
+    "whatsapp": "919876543210",
+    "instagram": "",
+    "location": ""
+  }
+]

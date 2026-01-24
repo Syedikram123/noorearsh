@@ -61,3 +61,4 @@ document.getElementById("langSelect").addEventListener("change", (e) => {
 
 /* Initial Load */
 loadQuestions("en");
+
